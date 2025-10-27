@@ -1,0 +1,1 @@
+# tugas-kak-resqy1
